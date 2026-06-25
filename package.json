@@ -1,0 +1,10 @@
+{
+  "name": "kalite-portal-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix kalite-portal run dev",
+    "build": "npm --prefix kalite-portal run build",
+    "preview": "npm --prefix kalite-portal run preview",
+    "self-check": "npm --prefix kalite-portal run self-check"
+  }
+}

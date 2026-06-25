@@ -1,0 +1,17 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "version": "1.11.0",
+    "libraryName": "kalite-portal",
+    "libraryId": "59ee97a1-7194-4f53-af2f-eae0545284d7",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "kalite-portal",
+    "skipFeatureDeployment": true,
+    "componentType": "webpart",
+    "framework": "react",
+    "componentName": "QualityPortal",
+    "componentDescription": "Kalite Portalı",
+    "isCreatingSolution": true,
+    "isDomainIsolated": "false"
+  }
+}
