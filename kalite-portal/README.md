@@ -1,6 +1,6 @@
 # Kalite Portalı
 
-React, Tailwind CSS ve Lucide ile hazırlanmış tek sayfalık kalite portalı. SharePoint üzerinde iç ağ kullanımı için tasarlanmıştır.
+React, Tailwind CSS ve Lucide ile hazırlanmış tek sayfalık kalite portalı. SharePoint üzerinde kullanım için tasarlanmıştır.
 
 ## Komutlar
 

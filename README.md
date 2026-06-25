@@ -1,6 +1,6 @@
 # Kalite Portalı
 
-SharePoint üzerinde, iç ağda kullanılmak üzere hazırlanmış React + Tailwind CSS kalite portalı.
+SharePoint üzerinde kullanılmak üzere hazırlanmış React + Tailwind CSS kalite portalı.
 
 ## Komutlar
 
